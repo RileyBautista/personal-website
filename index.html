@@ -4,6 +4,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/EaselPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/TextPlugin.min.js"></script>
     <!-- HTML Meta Tags -->
     <title>Riley Bautista's Portfolio</title>
     <meta name="description" content="The personal site for Riley Bautista, learn more about me, access my work, projects, and organizations I'm apart of!">
@@ -50,7 +55,7 @@
     <section class="bg-stone-100 flex justify-center">
         <div class="max-w-200 lg:max-w-300 min-w-60 pt-10 px-6">
             <h2 class="text-3xl font-inter font-bold text-stone-950">About Me</h2>
-            <p class="font-inter pt-2">
+            <p class="font-inter pt-2 box">
                 Hi, I'm Riley! I'm a Junior in high-school interested in Computer Science and Mechanical Engineering. Right now, i'm pursuing an Associates of Arts in Computer Science at Tri-C and on-track to earn the degree before I graduate high-school. <br><br>
                 Furthermore, I'm a community leader apart of the American Red Cross, FIRST, The Ohio Youth for Robotics, and Hack Club. So far, I've organized 4 blood drives, 2 hackathons, and a collection drive and I'm always looking for the next project to build. <br><br>
                 Feel free to explore my work below or reach out to connect!
@@ -191,7 +196,7 @@
             </div>
             <h2 class="pt-8 text-3xl font-inter font-bold text-stone-950">Certifications</h2>
             <div class="flex flex-col pt-3">
-                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row">
+                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row cert-card">
                     <div>
                         <img src="assets/certifications/fcc.webp" alt="logo of the fcc" class="max-w-20"> 
                     </div>
@@ -199,7 +204,7 @@
                         <h3 class="text-stone-50 font-inter font-semibold">Amateur Radio License, Technician Class</h3>
                     </div>
                 </div>
-                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row">
+                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row cert-card">
                     <div>
                         <img src="assets/certifications/osha.webp" alt="icon that says osha 10-hour safety certified" class="max-w-20"> 
                     </div>
@@ -207,7 +212,7 @@
                         <h3 class="text-stone-50 font-inter font-semibold">OSHA 10 Hour General Industry</h3>
                     </div>
                 </div>
-                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row">
+                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row cert-card">
                     <div>
                         <img src="assets/certifications/cfa.webp" alt="first aid/cpr/aed certified icon" class="max-w-20"> 
                     </div>
@@ -216,7 +221,7 @@
                         <a class="font-inter text-stone-50 text-sm underline hover:text-stone-200" href="https://www.redcross.org/take-a-class/qrcode?certnumber=020800I">View Certification</a>
                     </div>
                 </div>
-                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row">
+                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row cert-card">
                     <div>
                         <img src="assets/certifications/itf.webp" class="max-w-20" alt="IBM SkillsBuild digital badge icon"> 
                     </div>
@@ -225,7 +230,7 @@
                         <a class="font-inter text-stone-50 text-sm underline hover:text-stone-200" href="https://www.credly.com/badges/5a207d32-9a7e-4407-9f5a-71b91c0575d5/public_url">View Certification</a>
                     </div>
                 </div>
-                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row">
+                <div class="p-6 bg-stone-900 rounded-lg my-1.5 flex flex-row cert-card">
                     <div>
                         <img src="assets/certifications/wdf.webp" class="max-w-20" alt="IBM SkillsBuild digital badge icon"> 
                     </div>
@@ -237,26 +242,26 @@
             </div>
             <h2 class="pt-8 text-3xl font-inter font-bold text-stone-950">Awards and Recognitions</h2>
             <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-4 pt-3">
-                <div class="border border-stone-300 rounded-lg min-x-xs">
+                <div class="award-card border border-stone-300 rounded-lg min-x-xs">
                     <img src="assets/awards/ncsa.webp" alt="image of the ambassador award certificate">
                     <h4 class="ml-3 pt-3 font-inter font-bold text-stone-950">Ambassador Award</h4>
                     <h5 class="font-inter font-light text-sm ml-3 mb-4">National Community Service Awards</h5>
                 </div>
-                <div class="border border-stone-300 rounded-lg min-x-xs">
+                <div class="award-card border border-stone-300 rounded-lg min-x-xs">
                     <img src="assets/awards/cia.webp" alt="image of the serveohio community impact award certificate">
                     <h4 class="ml-3 pt-3 font-inter font-bold text-stone-950">Community Impact Award</h4>
                     <h5 class="font-inter font-light text-sm ml-3 mb-4">ServeOhio</h5>
                 </div>       
-                <div class="border border-stone-300 rounded-lg min-x-xs">
+                <div class="award-card border border-stone-300 rounded-lg min-x-xs">
                     <img src="assets/awards/ctc.webp" alt="image of the cleveland tech corps winning picture">
                     <h4 class="ml-3 pt-3 font-inter font-bold text-stone-950">Winning App</h4>
                     <h5 class="font-inter font-light text-sm ml-3 mb-4">2025 Cleveland TECH CORPS Hackathon</h5>
                 </div> 
-                <div class="border border-stone-300 rounded-lg min-x-xs">
+                <div class="award-card border border-stone-300 rounded-lg min-x-xs">
                     <h4 class="ml-3 pt-3 font-inter font-bold text-stone-950">2026 FIRST Leadership Award, Semi-Finalist</h4>
                     <h5 class="font-inter font-light text-sm ml-3 mb-4">FTC Team 30334</h5>
                 </div>
-                <div class="border border-stone-300 rounded-lg min-x-xs">
+                <div class="award-card border border-stone-300 rounded-lg min-x-xs">
                     <h4 class="ml-3 pt-3 font-inter font-bold text-stone-950">State Finalist</h4>
                     <h5 class="font-inter font-light text-sm ml-3 mb-4">Ohio Invention Convention</h5>
                 </div>             
