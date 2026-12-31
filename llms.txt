@@ -1,0 +1,47 @@
+# Riley Bautista
+
+> Personal website and portfolio of Riley Bautista, a high school junior pursuing an Associate of Arts in Computer Science at Cuyahoga Community College (Tri-C), with interests in Computer Science and Mechanical Engineering.
+
+Riley Bautista is on track to earn his Associate of Arts in Computer Science before graduating high school. He is a community leader involved with the American Red Cross, FIRST, The Ohio Youth for Robotics, and Hack Club. So far, he has organized 4 blood drives, 2 hackathons, and a collection drive.
+
+## Organizations
+
+- [MOSER Design System](https://moserdesign.org) ([GitHub](https://github.com/MOSERDesignSystem)): An alternative 3D printable structure for use in Educational Robotics.
+- [FTC Team 30334](https://bloodsweatandgears.team): A community robotics team founded in 2025. Competed at the Ohio Championship and earned the Judges Choice Award.
+- [Ohio Youth for Robotics](https://oyfr.org): A statewide youth-led organization dedicated to supporting FIRST and Robotics Education across Ohio.
+- American Red Cross: Youth Mission Advocate and Volunteer Recruitment Specialist. Organized several blood drives and led a region-wide personal care essentials drive supporting Veterans in need.
+- [Hack The Land](https://hacktheland.xyz): A local community organization dedicated to furthering access to Computer Science through hackathons.
+- Hack Club: An international teen movement supporting teen makers. Organized Scrapyard Cleveland, a satellite hackathon from Hack Club.
+
+## Projects
+
+- [The Coastline Paradox](https://coastline-paradox.rbautista.net) ([GitHub](https://github.com/RileyBautista/the-coastline-paradox)): A simple interactive website explaining the Coastline Paradox, made for the Hack Club Explorables Challenge.
+- [Explore Gerrymandering](https://explore-gerrymandering.rbautista.net) ([GitHub](https://github.com/RileyBautista/explore-gerrymandering)): An interactive website demonstrating how changing election boundaries can change results, made for the Hack Club Explorables Challenge.
+- [Publishing 3D Models](https://printables.com/@RileyBautista): Original 3D models published on Printables and cross-posted to Thangs, MakerWorld, and Thingables.
+- [Alicorn Ninja](https://github.com/Rileybautista/alicorn-ninja): A hardware and software project made at Hack Club Undercity where you play Fruit Ninja with a unicorn horn.
+- [Flappy Tennis](https://github.com/RileyBautista/FlappyTennis): A software-based project made at Hack Club Scrapyard where you play Flappy Bird with a tennis ball.
+- [ButtonUp](https://github.com/RileyBautista/ButtonUp): A small Godot platformer game where you interact with buttons that give you powerups, made for Hack Club Jumpstart.
+
+## GitHub Repositories
+
+- [HackPad](https://github.com/RileyBautista/HackPad): A hardware project made for Hack Club Highway using KiCad.
+- [BYU-I WDD131 Coursework](https://github.com/RileyBautista/BYUI-WDD131-Dynamic-Web-Fundamentals): Coursework for Dynamic Web Fundamentals, focusing on using JavaScript to interact with HTML.
+- [Tri-C IT2310 Coursework](https://github.com/RileyBautista/Tri-C-IT2310-Web-Programming): Coursework for Web Programming, covering the basics of web development.
+- [Folktale](https://github.com/RileyBautista/folktale): Submission for Hack Club Folktale.
+- [Example HTML Website](https://boba-drops.rbautista.net) ([GitHub](https://github.com/RileyBautista/boba-drops-website)): Submission for Hack Club Boba Drops.
+
+## Certifications
+
+- Amateur Radio License, Technician Class (FCC)
+- OSHA 10 Hour General Industry
+- [Adult and Pediatric First Aid/CPR/AED](https://www.redcross.org/take-a-class/qrcode?certnumber=020800I)
+- [IBM SkillsBuild Information Technology Fundamentals](https://www.credly.com/badges/5a207d32-9a7e-4407-9f5a-71b91c0575d5/public_url)
+- [IBM SkillsBuild Web Development Fundamentals](https://www.credly.com/badges/0bd422fb-c661-4801-973f-6ccfbff807b3/public_url)
+
+## Awards and Recognitions
+
+- Ambassador Award — National Community Service Awards
+- Community Impact Award — ServeOhio
+- Winning App — 2025 Cleveland TECH CORPS Hackathon
+- 2026 FIRST Leadership Award, Semi-Finalist — FTC Team 30334
+- State Finalist — Ohio Invention Convention
