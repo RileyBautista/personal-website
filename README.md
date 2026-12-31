@@ -15,6 +15,6 @@ This repository houses my personal website/portfolio! Containing information abo
 - This is a static site sooo I hope you can figure that out? I'm hosting it on my server at home running an instance of [Hack Club Orchard](https://orchard.hackclub.com/) 
 
 ### Try It Out!
-Try it out at https://coastline-paradox.rbautista.net
+Try it out at https://rbautista.net
 
 Feel free to contribute to this repository
